@@ -1,104 +1,86 @@
-**Water Budget** \- account of all water entering and leaving an area, $Precip=EvapoTranspir+Runoff+\Delta WaterStorage$  
-**Critical Zone** \- near-surface layer of Earth from top of vegetation canopy to bottom of groundwater  
-**Resident Time** \- average time a water molecule remains in a reservoir, $ResidenceTime=\frac{Volume\ of\ water}{Outflow}$  
-**Orographic Lift** \- when moist air is forced to rise over a mountain range, wetter on the windward (facing the wind) side, drier on leeward downwind side  
-**Rain Shadow** \- dry area on downwind side of a mountain, due to orographic lift  
-**Continentality** \- degree to which an area’s climate is affected by ocean proximity, oceans heat and cool slower than land which moderates temperature  
-**Lake Effect** \- when cold dry air moves over a relatively warmer lake, causes heavy precipitation (typically snow) on downwind shore  
-**Elevation** \- height of location relative to sea level, higher elevation means lower temperature and lower moisture, high elevation receive more precipitation due to condensation of rising air  
-**Perennial Stream** \- stream that flows all year under normal conditions, common in humid climates, steady groundwater or precipitation input  
-**Ephemeral Stream** \- stream that flows only during or shortly after precipitation, common in arid and semi-arid climates  
-**Playa** \- dry lake bed in arid and semi-arid region, forms when flash flood fills low basin and eventually evaporates leaving sediments and salts  
-**Evaporite Deposits** \- layers of minerals left behind when water evaporates  
-**Watershed** \- the entire area of land from which precipitation and runoff run into a common outlet  
-**Drainage Divide** \- high points of land that separate watersheds  
-**Drainage Density** \- $\frac{Total\ Stream\ Length}{Watershed\ Area}$  
-**Sinuosity** \- $\frac{channel\ length}{straight\ length}$, reflects how windy a river is  
-**Grain Size** \- (Clay, $<0.004mm$); (Silt, $[0.004mm,0.0625mm]$); (Sand, $[0.0625mm,2mm]$);   
-(Gravel, $>2mm$); smaller particles stay suspended for longer, finer sediments carry more pollutants due to greater surface area  
-**Sorting** \- how similar particle sizes are, glacial deposits are poorly sorted while beach sand is well sorted  
-**Roundness** \- how smooth sediment particles are, more transport means rounder grains  
-**Porosity** \- percentage of sediment that is empty space, determines how much water sediment can hold  
-**Permeability** \- how easily water moves through sediment, sand and gravel have high permeability while clay has low permeability, city environments have low permeability and thus high runoff, permeability is proportional to infiltration  
-**Dissolved Load** \- sediment load that is dissolved in the water and not visible  
-**Suspended Load** \- fine particles carried in the water column  
-**Bed Load** \- coarse sediment particles that move along the bed by rolling, sliding, or saltation (bouncing)  
-**Sediment Transport** \- movement of sediment by flowing water, rivers balance how much energy they have vs. how much sediment is available, energy more than sediment means erosion  
-**Sediment Capacity** \- maximum amount of sediment that can be transported, determined by stream discharge, velocity, and channel size  
-**Sediment Competence** \- largest particle size a stream can transport, determined by velocity and hydraulic radius  
-**Sediment Supply** \- rate at which sediment enters a stream, depends on geology and weathering, heavy rainfall especially in arid environments can increase, vegetation reduces sediment supply by stabilizing soil, human land use increases sediment supply  
-**Hydraulic Radius** \- $\frac{A}{P}$ where $A$ is cross-sectional area and $P$ is the wetted parameter  
-**Discharge** \- $AV$ where $A$ is cross-sectional area and $V$ is velocity  
-**Ripples** \- small wavy ridges of sand on riverbed, created by low flow velocity  
-**Dunes** \- big ripples, moderate flow conditions,   
-**Plane Bed** \- high velocity, smooth river bed  
-**Antidune** \- very high velocity, associated with supercritical flow, unstable and common during floods  
-**Point Bar** \- deposition found on the inside of meanders  
-**Mid-Channel Bar** \- common in braided rivers  
-**Alternate Bars** \- point bars that form on alternate sides of the river  
-**Cut Bank** \- bank on the outside edge of a meander where erosion is occurring  
-**Floodplain** \- broad flat area next to a river that periodically floods, very fertile  
-**Natural Levee** \- elevated ridges of sediment along river banks, form when overflowing water during a flood slows and deposits coarse sediment at channel edge  
-**Alluvial Fan** \- lobe of sediment that forms where a steep stream exits a mountain valley onto a flatter surface, due to stream velocity drop once slope levels out  
-**Hydraulic Gradient** \- $\frac{Vertical\ Drop}{Horizontal\ Distance}=\frac{{h}_{1}-{h}_{2}}{d}$  
-**Soil Zone** \- uppermost layer, plant roots absorb water, air and water and organic matter  
-**Vadose (Aeration) Zone** \- unsaturated zone of between soil and water table, pores contain both air and water, water is moving down through infiltration, not all pores are filled with water  
-**Capillary Fringe** \- thin layer directly above the water table, water is pulled upward by capillary action  
-**Water Table** \- boundary between unsaturated and saturated zones  
-**Phreatic Zone** \- saturated zone below the water table, groundwater flows through this zone  
-**Aquifer** \- underground layer of permeable rock or sediment that holds and transmits groundwater   
-**Aquitard** \- low permeability layer of rock adjacent to aquifer  
-**Aquiclude** \- nearly impermeable layer, no groundwater flow  
-**Confined Aquifer** \- aquifer between aquitard and aquiclude, water under pressure, good for artesian wells which rely on this pressure to bring water up  
-**Capillarity** \- tendency of water to move through tiny spaces against gravity due to adhesion and cohesion, finer particles means higher capillarity
+## Introduction
 
-Groundwater recharges when surface water infiltrates into the ground.  
-Groundwater discharge means groundwater can flow back to the surface to feed streams, springs, or wetlands.  
-Groundwater and surface water both feed into wetlands, which is why wetlands filter pollutants and moderate floods
+Scientists are smart. They design seemingly cool, clever, and **repeatable** experiments that can explain the different phenomena (an **observable** fact or event scientists try to explain) that make up our world\! To me, these tests and investigations always seemed too complex, too elaborate for the average person to even begin to understand. Oftentimes, even trying to follow their explanations can be daunting. So I began to wonder: *how* do scientists think that way? In this article, we’ll explore the scientist’s thought process and learn that it’s not a god-given ability, but a skill anyone can learn by understanding a few fundamental ideas and concepts. 
 
-**Effluent Streams** \- streams that receive groundwater input  
-**Influent Streams** \- streams that lose water to groundwater, water from the stream goes into the ground  
-**Baseflow** \- portion of streamflow supplied by groundwater, $Streamflow=Runoff+Baseflow$  
-**Urbanization** \- introduction of impervious surfaces, reduce groundwater recharge, increase runoff, more violent floods  
-**Saltwater Intrusion** \- coastal areas’ groundwater is composed of freshwater on top of denser saltwater, less groundwater means saltwater closer to water table means aquifer is contaminated with saltwater  
-**Cumec** \- unit of flow for one cubic meter of water per second
+Before that, though, I’ll explain to you why you should even try to think like one. And after that, I’ll give you some tools to help you succeed. Let’s dive in\!  
 
-$GroundwaterVelo=\frac{HydraulicGradient\ \times \ Permeability}{Porosity}$  
-$GroundwaterDischarge=Permeability\times HydraulicGradient\times CrossSectionalFlowArea$
+## Why think like a scientist
 
-**Permafrost** \- soil or sediment that remains continuously below freezing for at least two years  
-**Talik** \- rock or soil that stays unfrozen year-round in permafrost conditions, typically under deep lakes or underground  
-**Pingo** \- a conical hill formation that can form and persist only in permafrost conditions  
-**Closed System/Hydrostatic** \- forms when a lake is infilled with sediment, allowing water to settle below sediment, the water expands when frozen, uplifting the sediment to form a hill  
-**Trophic Status** \- describes how biologically productive a lake or body of water is  
-**Oligotrophic** \- deep, cold, exceptionally clear, characterized by low nutrient levels, high dissolved oxygen, and minimal algae growth  
-**Mesotrophic** \- balanced ecosystem with moderate water clarity, fair light penetration, and diverse aquatic plant and fish populations  
-**Eutrophic** \- high biological productivity due to excessive nutrients, dominated either by aquatic plants or algae, occasional excessive algal bloom will occur  
-**Hypertrophic** \-  excessive nutrient enrichment, frequent dense aquatic plant growth and visible algal blooms that deplete deep-water oxygen  
-**Karst Topography** \- distinctive landform assemblage developed as a consequence of water dissolving carbonate bedrock (usually limestone, dolomite, or marble)  
-**Abîme** \- deep steep-sided vertical shaft, formed by water flowing into fissures that expand into shafts, can open up into underground cave network  
-**Sinkhole/Cenote** \- a type of karst topography characterized as a natural depression or hole in the ground  
-**Solution Sinkhole** \- small depression, formed when water repeatedly pools in an area and deepens the depression through dissolving the rock  
-**Cover-subsidence Sinkhole** \- surface depression caused by finer overlying sediment particles filling in voids in underlying carbonate rock  
-**Cover-collapse Sinkhole** \- forms with cohesive soil, sediment particles fill in void creating an arch structure, arch collapses when the cavity becomes too big or load increases suddenly  
-**Solution/Karst Valley** \- long broad depression caused by rainwater gradually dissolving rock, remains of former surface stream valleys whose streams have been diverted underground as karst developed, may develop a series of sinkholes in the valley floor  
-**Karst Window/Fenster** \- karst feature where an underground stream becomes visible from the surface through a sinkhole,   
-**Spring \-** natural exit point at which groundwater emerges from an aquifer and flows across the ground surface   
-**Karst Spring/Exsurgence** \- a spring fed by a karstic system,   
-**Ponor/Estavelle** \- natural opening where surface water may flow into underground passages  
-**Polje** \- means field in Slavic languages, large flat-bottomed depression in karstic geological regions  
-**Curve Number (CN)** \- dimensionless value ranging from 30 to 100 that represents the runoff potential of a specific area, 30 means high infiltration and low runoff  
-**Dissolved Oxygen** **(DO)** \- concentration of oxygen gas in water, concentrated at surface from atmosphere and photosynthesis, often decreases in winter due to reduced photosynthesis and ice cover  
-**Lake pH** \- acidity or alkalinity of a lake, more acidic when there’s more respiration (winter), more basic when there’s more photosynthesis (summer)  
-**Epilimnion** \- Upper layer of a lake, warmest layer in summer, coldest layer in winter  
-**Hypolimnion** \- Bottom layer of a lake, coldest layer in summer, warmest layer in winter, depleted of DO due to organic decomposition, nutrients accumulate as sediments release  
-**Thermocline** \- temperature transition zone between the hypolimnion and epilimnion  
-**Turnover** \- spring or autumn, lake temperature becomes relatively uniform, DO and nutrients redistributed  
-**Holomictic** \- At least one turnover per year  
-**Monomictic** \- One turnover per year, warm → no ice cover and mixes in winter, cold → ice-covered most of the year and mixes in summer  
-**Dimictic** \- Two turnovers per year (spring and autumn), common in temperate climates  
-**Polymictic** \- Frequent mixing, typically shallow  
-**Amictic** \- Never mixes, typically due to permanent ice cover  
-**Meromictic** \- Deep layer of water that never mixes with surface water, typically due to high salinity/density difference  
-**Winterkill** \- Fish death due to very low DO levels under prolonged ice or snow cover
+The truth is, we can all be scientists. In fact, scientific thinking is a part of the very way we think and work through challenges in our daily lives. Knowledge of these core principles and ways of thinking will only strengthen our ability to succeed in any field, even right now as a student. Also, remember that scientists don’t *just* work in a lab. They can work with money, behind a computer, and even with a sports team\! Science is a vast field that encompasses many branches and therefore applies to many aspects of our world. There’s a good chance that you, at some point in your life, have applied the same thinking principles of a researcher in a lab.
+
+We should also remember that science, more than it is a field, is defined as “knowledge or a system of knowledge covering general truths or the operation of general laws, especially as obtained and tested through [scientific method](https://www.merriam-webster.com/dictionary/scientific%20method)” (Merriam-Webster).
+
+If you didn’t catch that, the definition essentially explains that science is a way of learning about the phenomena and laws of our world. This can be done using the scientific method, which segues us into our next topic\!
+
+## Overview of Scientific Method
+
+Earlier, I mentioned thinking like a scientist requires an understanding of some ideas and concepts. The Scientific Method is one of them.
+
+The Scientific Method is a process to prove or disprove a specific belief.
+
+1) **Observe** \- What do you see that you haven’t before? Once you have caught a phenomenon in the wild, you can move on to the next step.
+
+2) **Question** \- This one almost comes naturally after the first step: ask a question about what you saw. A question can just be asking *why* something works; it can be really simple. 
+
+3) **Research** \- Does your question have a solution? If it’s a more complex question, the answer may not come as easily, and you’ll have to do research to understand what leading theories are or are not.
+
+4) **Hypothesize** \- What do you think is the reason? A hypothesis **does not have to be true\!** These are what you think the cause(s) for the phenomena are/is, based on the research you’ve done. Now comes the fun part\!
+
+5) **Experiment** \- Design a repeatable experiment that can test your hypothesis and can generate data. Experiments usually only test one variable or aspect that you think is related to your phenomenon. Run your experiment **multiple times** and collect the data.
+
+6) **Analysis** \- What does the data say? What can you understand from this? Analysis also includes taking the **raw data** and putting it into an understandable form. Making graphs, tables, and other visuals can help you identify revealing patterns and help communicate your results. Make sure to note whether your hypothesis was proven\!
+
+7) **Communicate** \- Spread the message (even with us)\! You can post this online to forums and even journal websites that expose your work to other scientists. A discovery won’t be recognized if the scientist(s) didn’t tell anybody\!
+
+**One important note:** Neither you nor actual scientists have to follow this process exactly*.* These are guidelines to create a proposed explanation for your observation through unbiased, measurable tests. If you ran a fair experiment, one with a clear hypothesis and a well-made analysis, then you’re probably already following the Scientific Method\! 
+
+## Thinking like a scientist every day
+
+Here’s the part we’ve all been waiting for. *How do I actually make myself think like this daily?*
+
+### 01\. Observe
+
+Because this is Science by Sketch, here’s a graphic to introduce this point.
+
+::slideshow\[issac-newton-slideshow\]
+
+Hope you enjoyed that (especially the last slide).
+
+Contrary to what the media may depict, your observations are one of the most important parts of the scientific method. The ability to look at the world and even recognize the phenomena present is what kicks off a great experiment and discovery\! However, I do acknowledge that this can also be the most difficult part of the process. For most, observational skills take time to properly develop. However, through constant reflection on your own life, you can better these skills and eventually apply them to conclude.
+
+Here’s a good example: Take Isaac Newton’s understanding of gravity. He first hypothesized that the force that keeps us on the ground is the same that keeps the moon rotating around the Earth. Through some tests, he was able to expand his observation and claim that this force, gravity, is present in the entire universe. This massive breakthrough first came from his simple observation of gravity.  
+
+The observations and questions that you pose don’t have to be groundbreaking. They can be as simple as: 
+
+* “Why is grass green?”
+
+* “Why is the sky blue?”
+
+* “What’s the point of my pinky toe?”
+
+Now, a quick Google search will most likely give you reasons for all of these **phenomena** you see. However, priming yourself to observe the world in this way will carry on into your adult life and benefit you no matter what path you take\!
+
+### 02\. Make it hard for yourself.
+
+That’s right, I said it. Scientists first have to make their *own* observations and draw their *own* conclusions before checking their work with a search engine or Artificial Intelligence. The order matters here too. If you expose yourself to what has already been discovered, you risk biases and coming to a conclusion you don’t understand. In other words, do the work yourself *before* you compare with others. A good exercise: Take one observation you’ve made, and just *think* about it. Try to come up with an explanation based on what you **already know.** This brings you closer, or even on the same playing field, as scientists researching new topics that have never been explored before. Learning these perceptive skills will not only help you ask the *why,* but also generate the answer to your questions, even if you’re still a student.
+
+Now, I’m not saying you shouldn’t ask for help *at all*. *Not* asking for help will box you in and won’t help you get to a solution. Being able to ask for help is also another invaluable skill\! 
+
+### 03\. Be Curious
+
+This will help you with trying to explain observations yourself (the second bullet point). Being curious is the true catalyst for all science. You can’t observe if you’re not curious about your surroundings.
+
+Additionally, curiosity isn’t something someone is born with more than someone else. 
+
+Merriam-Webster defines the word curious as: “desire to know, and interest leading to inquiry.” The definition, in my opinion, is missing one defining characteristic of being curious: action. Although it is not technically a verb,   the word "curious” comes from actively trying to gain knowledge and actively trying to observe or investigate. It’s a conscious effort that, like making observations, may take time to improve upon. But once you get better at being curious, generating questions like the bullet points above will come much more easily\!
+
+## Conclusions
+
+Thanks for reading ‘till the end\!
+
+We covered that science is a perceptive, curiosity-driven field that anyone can learn the fundamentals of by applying basic observational skills of your own world. 
+
+We’ve also seen that being a scientist isn’t easy\! That’s another big point. I understand the methods I outlined won’t come easily, but through perseverance you can develop and use these skills to your advantage. 
+
+Lastly, science is **ongoing.**  Remember: You can *always* be aware of your surroundings, no matter where you are. You can *always* be curious. You can *always* be a scientist. 
 
