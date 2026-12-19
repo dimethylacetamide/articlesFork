@@ -1,0 +1,1 @@
+**CN Method** \- $Q=\frac{(P-{I}_{a}{)}^{2}}{P-{I}_{a}+S}$; $Q$ is discharge, $P$ is total rainfall depth, ${I}_{a}$ is initial abstraction (loss before runoff), $S$ is \= potential maximum soil moisture retention after runoff begins; Soil Conservation Service uses ${I}_{a}=0.2S$  
