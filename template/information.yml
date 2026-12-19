@@ -23,7 +23,7 @@ updated: "2026-12-19"
 #   - "Mathematics & Statistics"
 #   - "Environmental Science"
 #   - "Astronomy"
-category: "Biology"
+category: "Examination"
 # TYPE: It can either be...
 #   - "Informative"
 #   - "Current Events"
@@ -32,15 +32,16 @@ category: "Biology"
 #   - "History"
 #   - "Opinion"
 # Application
-type: "Informative"
+type: "Testy"
 
 # TAGS: At most five
 tags:
-  - "microscopy"
-  - "cells"
+  - "Arjun"
+  - "Yuvaraj"
+  - "EVIL ATCS PEOPLE R among us"
 
 # DESCRIPTION: Super short summary and at most 1 sentence
-description: "A look at the hidden structures and patterns that appear when we examine the world at microscopic scales."
+description: "im testing arjun's qualifications"
 
 # STATUS: It can either be...
 #   - "Brainstorming"
